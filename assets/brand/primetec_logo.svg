@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0E172A" />
+      <stop offset="100%" stop-color="#050811" />
+    </radialGradient>
+
+    <!-- Neon Cyan to Electric Blue Gradient -->
+    <linearGradient id="cyanBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="50%" stop-color="#0084FF" />
+      <stop offset="100%" stop-color="#7928CA" />
+    </linearGradient>
+
+    <!-- Violet Purple Glow Gradient -->
+    <linearGradient id="violetGlow" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7928CA" />
+      <stop offset="100%" stop-color="#00F0FF" />
+    </linearGradient>
+
+    <!-- Glowing Drop Shadow Filter -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Dark Shield / Circular Badge -->
+  <circle cx="250" cy="250" r="236" fill="url(#bgGrad)" stroke="rgba(0, 240, 255, 0.25)" stroke-width="3" />
+  <circle cx="250" cy="250" r="226" fill="none" stroke="rgba(121, 40, 202, 0.2)" stroke-width="1.5" stroke-dasharray="8 6" />
+
+  <!-- Center Atomic Rings -->
+  <g transform="translate(250, 195)" filter="url(#glow)">
+    <!-- Orbit 1 (Horizontal tilt) -->
+    <ellipse cx="0" cy="0" rx="95" ry="34" fill="none" stroke="url(#cyanBlueGrad)" stroke-width="3.5" transform="rotate(0)" opacity="0.9" />
+    <!-- Orbit 2 (60 deg tilt) -->
+    <ellipse cx="0" cy="0" rx="95" ry="34" fill="none" stroke="url(#violetGlow)" stroke-width="3.5" transform="rotate(60)" opacity="0.9" />
+    <!-- Orbit 3 (120 deg tilt) -->
+    <ellipse cx="0" cy="0" rx="95" ry="34" fill="none" stroke="url(#cyanBlueGrad)" stroke-width="3.5" transform="rotate(120)" opacity="0.9" />
+
+    <!-- Orbital Electron Nodes -->
+    <circle cx="95" cy="0" r="4.5" fill="#00F0FF" />
+    <circle cx="-47.5" cy="82.2" r="4.5" fill="#7928CA" />
+    <circle cx="-47.5" cy="-82.2" r="4.5" fill="#0084FF" />
+    <circle cx="47.5" cy="82.2" r="4" fill="#00F0FF" />
+    <circle cx="-95" cy="0" r="4" fill="#00F0FF" />
+    <circle cx="47.5" cy="-82.2" r="4" fill="#7928CA" />
+
+    <!-- Nucleus / Core -->
+    <circle cx="0" cy="0" r="16" fill="url(#cyanBlueGrad)" />
+    <circle cx="0" cy="0" r="8" fill="#FFFFFF" opacity="0.9" />
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="250" y="340" 
+        font-family="'Orbitron', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="38" 
+        font-weight="800" 
+        letter-spacing="5" 
+        text-anchor="middle" 
+        fill="#FFFFFF"
+        filter="url(#glow)">
+    PRIMETEC
+  </text>
+  
+  <text x="250" y="375" 
+        font-family="'Orbitron', 'Space Grotesk', -apple-system, sans-serif" 
+        font-size="16" 
+        font-weight="600" 
+        letter-spacing="14" 
+        text-anchor="middle" 
+        fill="#00F0FF"
+        opacity="0.9">
+    STORE
+  </text>
+
+  <!-- Subtle Tech Coordinate Indicators -->
+  <text x="250" y="420" 
+        font-family="monospace" 
+        font-size="10" 
+        letter-spacing="3" 
+        text-anchor="middle" 
+        fill="#64748B">
+    SECURITY • IT • POS • NETWORK • 213
+  </text>
+</svg>
