@@ -189,15 +189,12 @@
 
     /* Hero */
     .hero {
-      padding: 56px 0 64px;
+      padding: 52px 0 56px;
       border-bottom: 1px solid var(--rule);
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.05fr 1fr;
-      gap: 44px;
-      align-items: center;
+    .hero-inner {
+      max-width: 820px;
     }
 
     .kicker {
@@ -248,31 +245,6 @@
     .hero-facts span strong {
       color: var(--ink);
       font-weight: 600;
-    }
-
-    .video-frame {
-      background: var(--surface);
-      border: 1px solid var(--rule);
-      border-radius: var(--radius);
-      padding: 10px;
-    }
-
-    .video-frame video {
-      width: 100%;
-      height: auto;
-      display: block;
-      border-radius: 3px;
-      background: #141413;
-    }
-
-    .video-caption {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      padding: 10px 4px 2px;
-      font-size: 12px;
-      color: var(--muted);
     }
 
     /* Sections */
@@ -734,7 +706,6 @@
     }
 
     @media (max-width: 960px) {
-      .hero-grid,
       .flagship-top,
       .wms-screens,
       .grid-2,
@@ -778,8 +749,8 @@
 
   <main>
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
+      <div class="wrap">
+        <div class="hero-inner">
           <span class="kicker">PrimeTec Store · Khemis Miliana, Aïn Defla</span>
           <h1>Logiciels de gestion hors ligne, caméras de surveillance et réseau pour votre entreprise.</h1>
           <p class="hero-ar ar">برامج تسيير تعمل بدون إنترنت، تركيب كاميرات المراقبة والشبكات وعتاد نقاط البيع</p>
@@ -794,17 +765,6 @@
             <span><strong>Zone d'intervention :</strong> Aïn Defla, Blida, Chlef</span>
             <span><strong>Langues :</strong> Français &amp; Arabe</span>
             <span><strong>Devis :</strong> Facture proforma sous 24h</span>
-          </div>
-        </div>
-
-        <div class="video-frame">
-          <video controls preload="metadata" playsinline>
-            <source src="PrimeTec_Suite_Promo.mp4" type="video/mp4">
-            Votre navigateur ne lit pas la vidéo. <a href="PrimeTec_Suite_Promo.mp4">Télécharger la vidéo</a>.
-          </video>
-          <div class="video-caption">
-            <span>Présentation rapide de la suite PrimeTec</span>
-            <span class="mono">01:05 · HD</span>
           </div>
         </div>
       </div>
