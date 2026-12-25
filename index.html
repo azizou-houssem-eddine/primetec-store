@@ -543,7 +543,7 @@
     /* Complementary modules */
     .sub-grid {
       display: grid;
-      grid-template-columns: 1.25fr 1fr;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 20px;
       margin-top: 28px;
     }
@@ -611,6 +611,32 @@
       margin: 0;
       font-size: 14px;
       color: var(--muted);
+    }
+
+    .custom-dev-band {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .custom-dev-band h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+    }
+
+    .custom-dev-band p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 68ch;
     }
 
     /* Commitments & Arabic summary */
@@ -990,9 +1016,17 @@
           </article>
 
           <article class="mini-card">
-            <span class="tag" style="width:fit-content; margin-bottom:0;">Beauté &amp; Coiffure</span>
+            <span class="tag" style="width:fit-content; margin-bottom:0;">RH &amp; Biométrie ZKTeco</span>
+            <h3>PrimeTec HRM &amp; Pointage ZKTeco</h3>
+            <p>Gestion RH, présences, retards, heures supplémentaires, congés et paie connectés directement à vos pointeuses biométriques ZKTeco.</p>
+            <img src="assets/software/hrm_zkteco_demo.png" alt="Tableau de bord PrimeTec HRM et Pointage ZKTeco">
+          </article>
+
+          <article class="mini-card">
+            <span class="tag" style="width:fit-content; margin-bottom:0;">Coiffure · Esthétique · Spa</span>
             <h3>PrimeTec Salon Lite</h3>
-            <p>Gestion des rendez-vous, prestations par employé, ventes de produits et calcul clair de la recette journalière pour salons et instituts.</p>
+            <p>Rendez-vous, gestion des prestations, commissions du personnel, stock produits et caisse quotidienne pour salons et instituts.</p>
+            <img src="assets/software/salon_lite_demo.png" alt="Interface PrimeTec Salon Lite">
           </article>
         </div>
       </div>
@@ -1043,6 +1077,15 @@
             </div>
           </article>
         </div>
+
+        <div class="custom-dev-band">
+          <div>
+            <span class="tag" style="margin-bottom:8px;">Sur Mesure · Web · Bureau · Mobile</span>
+            <h3>Développement Logiciel Sur Mesure</h3>
+            <p>Besoin d'un outil adapté à votre métier ou à vos procédures internes ? Nous concevons des applications de gestion web, bureau et mobile selon votre cahier des charges, avec installation et formation de vos équipes.</p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="https://wa.me/213668807219?text=Bonjour%20PrimeTec%20Store%2C%20je%20souhaite%20discuter%20d%27un%20logiciel%20sur%20mesure." target="_blank" rel="noopener">Discuter de votre besoin</a>
+        </div>
       </div>
     </section>
 
@@ -1073,7 +1116,7 @@
             نرافق التجار، المستودعات، المطاعم، المدارس الخاصة والعيادات الطبية في عين الدفلى، البليدة والشلف بحلول عملية تعمل باللغتين العربية والفرنسية وبدون الحاجة الدائمة للإنترنت.
           </p>
           <ul>
-            <li>برامج تسيير المخازن (WMS)، نقاط البيع (POS)، المطاعم، المدارس والعيادات.</li>
+            <li>برامج تسيير المخازن (WMS)، نقاط البيع (POS)، المطاعم، المدارس، العيادات، صالونات الحلاقة، وتسيير الموارد البشرية مع أجهزة البصمة ZKTeco، بالإضافة إلى تطوير البرامج حسب الطلب.</li>
             <li>تركيب كاميرات المراقبة (Dahua و Hikvision)، البوابات الدوارة (Tourniquets)، التحكم في الدخول وأجهزة البصمة.</li>
             <li>تهيئة الشبكات الداخلية والويفي المهني وتوفير عتاد الكاشير والطابعات الحرارية.</li>
             <li>تنقل ميداني، تكوين العمال، وفاتورة أولية (Proforma) خلال 24 ساعة.</li>
